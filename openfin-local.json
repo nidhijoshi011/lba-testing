@@ -1,0 +1,70 @@
+{
+  "devtools_port": 9090,
+  "licenseKey": "d88b8550-37e2-469f-8b28-68284e5c0f0b",
+  "deleteRemovedAssets": true,
+  "runtime": {
+    "arguments": "--inspect --enable-mesh --security-realm=marketaxess-workspace-provider-stg --remote-debugging-port=9222",
+    "version": "36.122.80.11"
+  },
+  "enableAppLogging": true, 
+  "logManagement": {
+    "enabled": true
+  },
+  "platform": {
+    "uuid": "marketaxess-workspace-provider-stg",
+    "icon": "https://lb.appx-stg.marketaxess.com/favicon_circle.ico",
+    "autoShow": false,
+    "preventQuitOnLastWindowClosed": true,
+    "providerUrl": "https://lb.appx-stg.marketaxess.com/#/provider",
+    "permissions": {
+      "System": {
+        "downloadAsset": true,
+        "launchExternalProcess": true,
+        "readRegistryValue": false,
+        "terminateExternalProcess": true
+      }
+    },
+    "defaultWindowOptions": {
+      "permissions": {
+        "System": {
+          "downloadAsset": true,
+          "launchExternalProcess": true,
+          "readRegistryValue": false,
+          "terminateExternalProcess": true
+        }
+      }
+    },
+    "defaultViewOptions": {
+      "permissions": {
+        "System": {
+          "downloadAsset": true,
+          "launchExternalProcess": true,
+          "readRegistryValue": false,
+          "terminateExternalProcess": true
+        }
+      }
+    }
+  },
+  "shortcut": {
+    "company": "MarketAxess",
+    "description": "MarketAxess Workspace (OpenFin)",
+    "icon": "https://lb.appx-stg.marketaxess.com/favicon_circle-stg.ico",
+    "name": "MarketAxess Workspace STG",
+    "target": ["desktop", "start-menu"]
+  },
+  "supportInformation": {
+    "company": "MarketAxess",
+    "product": "LiquidityBridge",
+    "email": "support@tradewestsystems.com",
+    "forwardErrorReports": true
+  },
+  "appAssets": [],
+  "customSettings": {
+    "appProviders": [
+      {
+        "appsSourceUrl": "https://lb.appx-stg.marketaxess.com/apps.json",
+        "appAssetTag": "appasset"
+      }
+    ]
+  }
+}

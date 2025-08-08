@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.2.0",
+    "@wdio/appium-service": "^9.18.4",
+    "@wdio/cli": "^9.18.4",
+    "@wdio/local-runner": "^9.18.4",
+    "@wdio/mocha-framework": "^9.18.0",
+    "@wdio/spec-reporter": "^9.18.0",
+    "dotenv": "^17.2.1",
+    "save": "^2.9.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "webdriverio": "^9.18.4"
+  },
+  "devDependencies": {
+    "appium": "^2.19.0",
+    "appium-mac2-driver": "^2.2.2",
+    "appium-uiautomator2-driver": "^4.2.7"
+  },
+  "name": "lba-testing",
+  "description": "TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx ts-node run_all.ts",
+    "test": "cd lba_playwright_tests && npx playwright test tests/rpt.spec.ts --headed",
+    "debug-cdp": "cd lba_playwright_tests && npx ts-node debug/test-cdp-connection.ts",
+    "python-only": "python lba-native-actions/main.py",
+    "playwright-only": "cd lba_playwright_tests && npx playwright test --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

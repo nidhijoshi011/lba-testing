@@ -1,0 +1,14 @@
+{
+  "startup_app": {
+    "name": "Reverse PT",
+    "uuid": "rpt",
+    "url": "https://lb-rpt.appx-stg.marketaxess.com/",
+    "autoshow": true,
+    "defaultWidth": 1280,
+    "defaultHeight": 800
+  },
+  "runtime": {
+    "version": "40.130.101.1",
+    "arguments": "--remote-debugging-port=9223"
+  }
+}
